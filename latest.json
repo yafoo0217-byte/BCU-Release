@@ -1,39 +1,39 @@
 {
-  "tag_name": "v0.99.11",
-  "name": "v0.99.11",
-  "body": "## Stage VS v0.99.11: 번호로 읽기\n\n댓글로 만들기에서 **`아군886`**, **`적798`**처럼 번호로 쓸 수 있어요. 한국어 이름이 아직 없는 신캐도 바로 넣을 수 있어요.\n\n### 받는 법\nBCU 실행기를 켜면 자동으로 받아요. VS 모드 카드를 골라서 실행하세요.\n",
-  "published_at": "2026-12-24T13:50:06Z",
-  "commit": "d8c572aee5e516e98cb4f37c413b3f0845a47a93",
+  "tag_name": "v0.99.12",
+  "name": "v0.99.12",
+  "body": "## Stage VS v0.99.12: 이터니스\n\n신캐 **이터니스**를 이름으로 쓸 수 있어요(유구한 모험가 이터니스, 진리의 탐구자 이터니스도 돼요). 한국어 이름이 게임 데이터에 아직 없어서 따로 넣었어요.\n\n### 받는 법\nBCU 실행기를 켜면 자동으로 받아요. VS 모드 카드를 골라서 실행하세요.\n",
+  "published_at": "2026-12-24T14:07:32Z",
+  "commit": "b018222db31a4c53fe67d3597cd6882a78e05815",
   "assets": [
     {
       "name": "BCU-Launcher-setup.zip",
       "size": 51824,
-      "browser_download_url": "https://raw.githubusercontent.com/yafoo0217-byte/BCU-Release/d8c572aee5e516e98cb4f37c413b3f0845a47a93/releases/0.99.11/BCU-Launcher-setup.zip"
+      "browser_download_url": "https://raw.githubusercontent.com/yafoo0217-byte/BCU-Release/b018222db31a4c53fe67d3597cd6882a78e05815/releases/0.99.12/BCU-Launcher-setup.zip"
     },
     {
       "name": "BCU-Launcher.bat",
       "size": 797,
-      "browser_download_url": "https://raw.githubusercontent.com/yafoo0217-byte/BCU-Release/d8c572aee5e516e98cb4f37c413b3f0845a47a93/releases/0.99.11/BCU-Launcher.bat"
+      "browser_download_url": "https://raw.githubusercontent.com/yafoo0217-byte/BCU-Release/b018222db31a4c53fe67d3597cd6882a78e05815/releases/0.99.12/BCU-Launcher.bat"
     },
     {
       "name": "BCU-Launcher.jar",
       "size": 53175,
-      "browser_download_url": "https://raw.githubusercontent.com/yafoo0217-byte/BCU-Release/d8c572aee5e516e98cb4f37c413b3f0845a47a93/releases/0.99.11/BCU-Launcher.jar"
+      "browser_download_url": "https://raw.githubusercontent.com/yafoo0217-byte/BCU-Release/b018222db31a4c53fe67d3597cd6882a78e05815/releases/0.99.12/BCU-Launcher.jar"
     },
     {
       "name": "BCU-Normal-0-5-8-9.jar",
       "size": 2009517,
-      "browser_download_url": "https://raw.githubusercontent.com/yafoo0217-byte/BCU-Release/d8c572aee5e516e98cb4f37c413b3f0845a47a93/releases/0.99.11/BCU-Normal-0-5-8-9.jar"
+      "browser_download_url": "https://raw.githubusercontent.com/yafoo0217-byte/BCU-Release/b018222db31a4c53fe67d3597cd6882a78e05815/releases/0.99.12/BCU-Normal-0-5-8-9.jar"
     },
     {
       "name": "BCU-VS-0-5-8-12.jar",
-      "size": 2293083,
-      "browser_download_url": "https://raw.githubusercontent.com/yafoo0217-byte/BCU-Release/d8c572aee5e516e98cb4f37c413b3f0845a47a93/releases/0.99.11/BCU-VS-0-5-8-12.jar"
+      "size": 2293180,
+      "browser_download_url": "https://raw.githubusercontent.com/yafoo0217-byte/BCU-Release/b018222db31a4c53fe67d3597cd6882a78e05815/releases/0.99.12/BCU-VS-0-5-8-12.jar"
     },
     {
       "name": "manifest.json",
       "size": 911,
-      "browser_download_url": "https://raw.githubusercontent.com/yafoo0217-byte/BCU-Release/d8c572aee5e516e98cb4f37c413b3f0845a47a93/releases/0.99.11/manifest.json"
+      "browser_download_url": "https://raw.githubusercontent.com/yafoo0217-byte/BCU-Release/b018222db31a4c53fe67d3597cd6882a78e05815/releases/0.99.12/manifest.json"
     }
   ]
 }
