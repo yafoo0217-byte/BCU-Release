@@ -1,39 +1,39 @@
 {
-  "tag_name": "v0.98.7",
-  "name": "v0.98.7",
-  "body": "## Stage VS v0.98.7: 휴대폰용 전체 묶음\n\n고화질 내보내기 창에 **`휴대폰용 전체 묶음: 아군 전부 / 적 전부 / 배경 전부`**가 생겼어요. 게임의 모든 아군(모든 형태), 적, 배경을 번호와 이름과 함께 약 80MB짜리 zip 여러 개(`BCU 폴더/img/휴대폰 묶음/`)로 묶어요(몇 분 걸려요). 휴대폰 페이지 **냥코 애니 GIF 공방**의 `묶음 넣기`로 한 번 넣으면, 그다음부터는 번호나 이름으로 아무 캐릭터나 골라서 **게임 배경 위에서** 보고(확대, 이동, 조작판, 배경 켬/끔), **투명 GIF** 또는 **배경 넣은 GIF**로 저장 범위를 정해 저장할 수 있어요. 몸 GIF에는 이제 기본으로 빛도 들어가요(빛 따로 뽑기는 고급 설정).\n\n### 받는 법\nBCU 실행기를 켜면 자동으로 받아요. VS 모드 카드를 골라서 실행하세요.\n",
-  "published_at": "2026-11-22T05:45:08Z",
-  "commit": "6b2762fb51fafe6d300436f0172d7f37bc6a318a",
+  "tag_name": "v0.99.0",
+  "name": "v0.99.0",
+  "body": "## Stage VS v0.99.0: BCU 0.5.8.12로 옮김, 시험판\n\n모드를 공식 BCU 최신 소스(0.5.8.12, 코어 0.7.24.0) 위로 옮겼어요.\n- ① 냥코 15.7과 16.0/16.1 데이터, 피버 모드, 글자 표시·카메라 조종 능력, 메뉴 배경, 테두리 없는 창 등 공식 새 기능이 모두 들어가요.\n- ② 직접 흉내 냈던 16.0 댄싱 해방구 6개는 공식 스테이지로 바뀌고(성 체력, 적, 배율이 같은 걸 확인), 언어 파일에 이름이 생기기 전까지는 우리 이름을 붙여서 댓글로 만들기에서 계속 찾을 수 있어요.\n- ③ 새 카메라 조종 능력과 피버 모드는 VS 모드의 카메라, 확대, 전투에는 끼어들지 않아요.\n- ④ jar 이름은 `BCU-0-5-8-12.jar`예요. 예전 `BCU-0-5-8-9.jar`(v0.98.7)도 그대로 둬요. 실행기로 자동 업데이트돼요. 문제가 있으면 `이전 버전으로 되돌리기`에서 v0.98.7을 고르세요.\n- ⑤ 16.0/16.1 캐릭터는 공식 자동 업데이트 목록에 등록되면 자동으로 받아요. 일반 모드는 공식 jar가 나올 때까지 0.5.8.9 그대로예요.\n\n### 받는 법\nBCU 실행기를 켜면 자동으로 받아요. VS 모드 카드를 골라서 실행하세요.\n",
+  "published_at": "2026-12-24T10:03:00Z",
+  "commit": "642cc58b8f430a558b838915a7d1e0dd8ce50fac",
   "assets": [
     {
       "name": "BCU-Launcher-setup.zip",
       "size": 51824,
-      "browser_download_url": "https://raw.githubusercontent.com/yafoo0217-byte/BCU-Release/6b2762fb51fafe6d300436f0172d7f37bc6a318a/releases/0.98.7/BCU-Launcher-setup.zip"
+      "browser_download_url": "https://raw.githubusercontent.com/yafoo0217-byte/BCU-Release/642cc58b8f430a558b838915a7d1e0dd8ce50fac/releases/0.99.0/BCU-Launcher-setup.zip"
     },
     {
       "name": "BCU-Launcher.bat",
       "size": 797,
-      "browser_download_url": "https://raw.githubusercontent.com/yafoo0217-byte/BCU-Release/6b2762fb51fafe6d300436f0172d7f37bc6a318a/releases/0.98.7/BCU-Launcher.bat"
+      "browser_download_url": "https://raw.githubusercontent.com/yafoo0217-byte/BCU-Release/642cc58b8f430a558b838915a7d1e0dd8ce50fac/releases/0.99.0/BCU-Launcher.bat"
     },
     {
       "name": "BCU-Launcher.jar",
       "size": 53175,
-      "browser_download_url": "https://raw.githubusercontent.com/yafoo0217-byte/BCU-Release/6b2762fb51fafe6d300436f0172d7f37bc6a318a/releases/0.98.7/BCU-Launcher.jar"
+      "browser_download_url": "https://raw.githubusercontent.com/yafoo0217-byte/BCU-Release/642cc58b8f430a558b838915a7d1e0dd8ce50fac/releases/0.99.0/BCU-Launcher.jar"
     },
     {
       "name": "BCU-Normal-0-5-8-9.jar",
       "size": 2009517,
-      "browser_download_url": "https://raw.githubusercontent.com/yafoo0217-byte/BCU-Release/6b2762fb51fafe6d300436f0172d7f37bc6a318a/releases/0.98.7/BCU-Normal-0-5-8-9.jar"
+      "browser_download_url": "https://raw.githubusercontent.com/yafoo0217-byte/BCU-Release/642cc58b8f430a558b838915a7d1e0dd8ce50fac/releases/0.99.0/BCU-Normal-0-5-8-9.jar"
     },
     {
-      "name": "BCU-VS-0-5-8-9.jar",
-      "size": 2330510,
-      "browser_download_url": "https://raw.githubusercontent.com/yafoo0217-byte/BCU-Release/6b2762fb51fafe6d300436f0172d7f37bc6a318a/releases/0.98.7/BCU-VS-0-5-8-9.jar"
+      "name": "BCU-VS-0-5-8-12.jar",
+      "size": 2278978,
+      "browser_download_url": "https://raw.githubusercontent.com/yafoo0217-byte/BCU-Release/642cc58b8f430a558b838915a7d1e0dd8ce50fac/releases/0.99.0/BCU-VS-0-5-8-12.jar"
     },
     {
       "name": "manifest.json",
-      "size": 906,
-      "browser_download_url": "https://raw.githubusercontent.com/yafoo0217-byte/BCU-Release/6b2762fb51fafe6d300436f0172d7f37bc6a318a/releases/0.98.7/manifest.json"
+      "size": 910,
+      "browser_download_url": "https://raw.githubusercontent.com/yafoo0217-byte/BCU-Release/642cc58b8f430a558b838915a7d1e0dd8ce50fac/releases/0.99.0/manifest.json"
     }
   ]
 }
