@@ -1,5 +1,5 @@
 {
-  "version": "0.99.1",
+  "version": "0.99.6",
   "bcuVersion": "0.5.8.12",
   "normalJar": "BCU-Normal-0-5-8-9.jar",
   "vsJar": "BCU-VS-0-5-8-12.jar",
@@ -19,8 +19,8 @@
     {
       "path": "BCU-VS-0-5-8-12.jar",
       "asset": "BCU-VS-0-5-8-12.jar",
-      "sha256": "12c5bff666e5e297cb1d89ddd50d4e85aac682c5948fb5a3234f02ddcc18e078",
-      "size": 2279001
+      "sha256": "49813833368ca86b67eb8b6ac2dfc47fdc24f5ef7f3a798d07b822dfb15c34d1",
+      "size": 2280565
     },
     {
       "path": "BCU 실행기.bat",
