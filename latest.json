@@ -1,39 +1,39 @@
 {
-  "tag_name": "v0.99.3",
-  "name": "v0.99.3",
-  "body": "## Stage VS v0.99.3: 스테이지 VS 체력바 정리\n\n사용자 스크린샷: 스테이지 VS에서 적이 많으면 체력바가 화면을 덮었어요. 이제 한 팀에 적이 10마리를 넘으면 **보스만** 체력바가 보이고, 6마리 이하로 줄면 다시 다 보여요. 전투 중 **`B`(한글 `ㅠ`)** 키로 자동 → 전부 → 보스만 → 성만으로 바꿀 수 있고, 고른 건 기억해요(`vs-bars.txt`). 성 체력바는 늘 보여요. 난투의 유닛 체력바는 그대로예요.\n\n### 받는 법\nBCU 실행기를 켜면 자동으로 받아요. VS 모드 카드를 골라서 실행하세요.\n",
-  "published_at": "2026-12-24T11:15:37Z",
-  "commit": "c680db45dcf033267078ab9ca538cedff5f83019",
+  "tag_name": "v0.99.4",
+  "name": "v0.99.4",
+  "body": "## Stage VS v0.99.4: 레전드 스토리 제로 읽기\n\n댓글로 만들기가 \"모든 레전드 스토리 **제로** 보스\"를 레전드 스토리 보스 전체(19종)로 읽던 버그를 고쳤어요. 이제 \"레제로\"와 똑같이 5종만 나와요.\n\n### 받는 법\nBCU 실행기를 켜면 자동으로 받아요. VS 모드 카드를 골라서 실행하세요.\n",
+  "published_at": "2026-12-24T11:23:55Z",
+  "commit": "84f4867c1294d241a4cd737af63bc3b5f8d818de",
   "assets": [
     {
       "name": "BCU-Launcher-setup.zip",
       "size": 51824,
-      "browser_download_url": "https://raw.githubusercontent.com/yafoo0217-byte/BCU-Release/c680db45dcf033267078ab9ca538cedff5f83019/releases/0.99.3/BCU-Launcher-setup.zip"
+      "browser_download_url": "https://raw.githubusercontent.com/yafoo0217-byte/BCU-Release/84f4867c1294d241a4cd737af63bc3b5f8d818de/releases/0.99.4/BCU-Launcher-setup.zip"
     },
     {
       "name": "BCU-Launcher.bat",
       "size": 797,
-      "browser_download_url": "https://raw.githubusercontent.com/yafoo0217-byte/BCU-Release/c680db45dcf033267078ab9ca538cedff5f83019/releases/0.99.3/BCU-Launcher.bat"
+      "browser_download_url": "https://raw.githubusercontent.com/yafoo0217-byte/BCU-Release/84f4867c1294d241a4cd737af63bc3b5f8d818de/releases/0.99.4/BCU-Launcher.bat"
     },
     {
       "name": "BCU-Launcher.jar",
       "size": 53175,
-      "browser_download_url": "https://raw.githubusercontent.com/yafoo0217-byte/BCU-Release/c680db45dcf033267078ab9ca538cedff5f83019/releases/0.99.3/BCU-Launcher.jar"
+      "browser_download_url": "https://raw.githubusercontent.com/yafoo0217-byte/BCU-Release/84f4867c1294d241a4cd737af63bc3b5f8d818de/releases/0.99.4/BCU-Launcher.jar"
     },
     {
       "name": "BCU-Normal-0-5-8-9.jar",
       "size": 2009517,
-      "browser_download_url": "https://raw.githubusercontent.com/yafoo0217-byte/BCU-Release/c680db45dcf033267078ab9ca538cedff5f83019/releases/0.99.3/BCU-Normal-0-5-8-9.jar"
+      "browser_download_url": "https://raw.githubusercontent.com/yafoo0217-byte/BCU-Release/84f4867c1294d241a4cd737af63bc3b5f8d818de/releases/0.99.4/BCU-Normal-0-5-8-9.jar"
     },
     {
       "name": "BCU-VS-0-5-8-12.jar",
-      "size": 2279895,
-      "browser_download_url": "https://raw.githubusercontent.com/yafoo0217-byte/BCU-Release/c680db45dcf033267078ab9ca538cedff5f83019/releases/0.99.3/BCU-VS-0-5-8-12.jar"
+      "size": 2279893,
+      "browser_download_url": "https://raw.githubusercontent.com/yafoo0217-byte/BCU-Release/84f4867c1294d241a4cd737af63bc3b5f8d818de/releases/0.99.4/BCU-VS-0-5-8-12.jar"
     },
     {
       "name": "manifest.json",
       "size": 910,
-      "browser_download_url": "https://raw.githubusercontent.com/yafoo0217-byte/BCU-Release/c680db45dcf033267078ab9ca538cedff5f83019/releases/0.99.3/manifest.json"
+      "browser_download_url": "https://raw.githubusercontent.com/yafoo0217-byte/BCU-Release/84f4867c1294d241a4cd737af63bc3b5f8d818de/releases/0.99.4/manifest.json"
     }
   ]
 }
