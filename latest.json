@@ -1,39 +1,39 @@
 {
-  "tag_name": "v0.99.4",
-  "name": "v0.99.4",
-  "body": "## Stage VS v0.99.4: 레전드 스토리 제로 읽기\n\n댓글로 만들기가 \"모든 레전드 스토리 **제로** 보스\"를 레전드 스토리 보스 전체(19종)로 읽던 버그를 고쳤어요. 이제 \"레제로\"와 똑같이 5종만 나와요.\n\n### 받는 법\nBCU 실행기를 켜면 자동으로 받아요. VS 모드 카드를 골라서 실행하세요.\n",
-  "published_at": "2026-12-24T11:23:55Z",
-  "commit": "84f4867c1294d241a4cd737af63bc3b5f8d818de",
+  "tag_name": "v0.99.5",
+  "name": "v0.99.5",
+  "body": "## Stage VS v0.99.5: 시청자 댓글 그대로 읽기\n\n\"에일리언 노보물+ 모든 레전드 스토리 보스 vs 스타 에일리언+레제로 보스+제로루자\"를 고치지 않고 붙여넣어도 읽어요. **에일리언**(에얼리언, 에어리언) 맞춤법, 새 묶음 **스타 에이리언**(별 에이리언), 별명 **제로루자**. 댓글에 스타 에이리언이 따로 나오면 그냥 \"에이리언\"은 스타가 아닌 에이리언만 뜻해요.\n\n### 받는 법\nBCU 실행기를 켜면 자동으로 받아요. VS 모드 카드를 골라서 실행하세요.\n",
+  "published_at": "2026-12-24T11:30:50Z",
+  "commit": "6d247bd1ac4abd2d4dec75bc3779c749f7a081ea",
   "assets": [
     {
       "name": "BCU-Launcher-setup.zip",
       "size": 51824,
-      "browser_download_url": "https://raw.githubusercontent.com/yafoo0217-byte/BCU-Release/84f4867c1294d241a4cd737af63bc3b5f8d818de/releases/0.99.4/BCU-Launcher-setup.zip"
+      "browser_download_url": "https://raw.githubusercontent.com/yafoo0217-byte/BCU-Release/6d247bd1ac4abd2d4dec75bc3779c749f7a081ea/releases/0.99.5/BCU-Launcher-setup.zip"
     },
     {
       "name": "BCU-Launcher.bat",
       "size": 797,
-      "browser_download_url": "https://raw.githubusercontent.com/yafoo0217-byte/BCU-Release/84f4867c1294d241a4cd737af63bc3b5f8d818de/releases/0.99.4/BCU-Launcher.bat"
+      "browser_download_url": "https://raw.githubusercontent.com/yafoo0217-byte/BCU-Release/6d247bd1ac4abd2d4dec75bc3779c749f7a081ea/releases/0.99.5/BCU-Launcher.bat"
     },
     {
       "name": "BCU-Launcher.jar",
       "size": 53175,
-      "browser_download_url": "https://raw.githubusercontent.com/yafoo0217-byte/BCU-Release/84f4867c1294d241a4cd737af63bc3b5f8d818de/releases/0.99.4/BCU-Launcher.jar"
+      "browser_download_url": "https://raw.githubusercontent.com/yafoo0217-byte/BCU-Release/6d247bd1ac4abd2d4dec75bc3779c749f7a081ea/releases/0.99.5/BCU-Launcher.jar"
     },
     {
       "name": "BCU-Normal-0-5-8-9.jar",
       "size": 2009517,
-      "browser_download_url": "https://raw.githubusercontent.com/yafoo0217-byte/BCU-Release/84f4867c1294d241a4cd737af63bc3b5f8d818de/releases/0.99.4/BCU-Normal-0-5-8-9.jar"
+      "browser_download_url": "https://raw.githubusercontent.com/yafoo0217-byte/BCU-Release/6d247bd1ac4abd2d4dec75bc3779c749f7a081ea/releases/0.99.5/BCU-Normal-0-5-8-9.jar"
     },
     {
       "name": "BCU-VS-0-5-8-12.jar",
-      "size": 2279893,
-      "browser_download_url": "https://raw.githubusercontent.com/yafoo0217-byte/BCU-Release/84f4867c1294d241a4cd737af63bc3b5f8d818de/releases/0.99.4/BCU-VS-0-5-8-12.jar"
+      "size": 2280391,
+      "browser_download_url": "https://raw.githubusercontent.com/yafoo0217-byte/BCU-Release/6d247bd1ac4abd2d4dec75bc3779c749f7a081ea/releases/0.99.5/BCU-VS-0-5-8-12.jar"
     },
     {
       "name": "manifest.json",
       "size": 910,
-      "browser_download_url": "https://raw.githubusercontent.com/yafoo0217-byte/BCU-Release/84f4867c1294d241a4cd737af63bc3b5f8d818de/releases/0.99.4/manifest.json"
+      "browser_download_url": "https://raw.githubusercontent.com/yafoo0217-byte/BCU-Release/6d247bd1ac4abd2d4dec75bc3779c749f7a081ea/releases/0.99.5/manifest.json"
     }
   ]
 }
