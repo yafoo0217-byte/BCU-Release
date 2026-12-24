@@ -1,13 +1,13 @@
 {
-  "version": "0.98.3",
-  "bcuVersion": "0.5.8.9",
+  "version": "0.99.0",
+  "bcuVersion": "0.5.8.12",
   "normalJar": "BCU-Normal-0-5-8-9.jar",
-  "vsJar": "BCU-VS-0-5-8-9.jar",
+  "vsJar": "BCU-VS-0-5-8-12.jar",
   "files": [
     {
       "path": "BCU-Launcher.jar",
       "asset": "BCU-Launcher.jar",
-      "sha256": "353eb4d4f38ce6cf8f99a3cda5f712507e61318e1e38d4e2f129b6fb875f1aa4",
+      "sha256": "dbcc4255d92e822cc611fc9e8da02316d50b3894d9e5576021d72fdb7d0f4ce6",
       "size": 53175
     },
     {
@@ -17,10 +17,10 @@
       "size": 2009517
     },
     {
-      "path": "BCU-VS-0-5-8-9.jar",
-      "asset": "BCU-VS-0-5-8-9.jar",
-      "sha256": "d5cae93f2c5b4434f09495af89802461b22734767e09702930cdb9557abc50a5",
-      "size": 2320493
+      "path": "BCU-VS-0-5-8-12.jar",
+      "asset": "BCU-VS-0-5-8-12.jar",
+      "sha256": "90c68fc75f65a4ed125bbdbbb7daf0cdf7f85a72f0c4847949da276ba630d0fb",
+      "size": 2278978
     },
     {
       "path": "BCU 실행기.bat",
